@@ -1,1 +1,114 @@
+{
 
+        "Groceries & Kitchen": {
+
+            "Vegetables": [
+                ["Potato", 30],
+                ["Onion", 40],
+                ["Tomato", 35],
+                ["Cauliflower", 50],
+                ["Cabbage", 40]
+            ],
+
+            "Oil & Ghee": [
+                ["Mustard Oil", 150],
+                ["Sunflower Oil", 130],
+                ["Ghee", 550]
+            ],
+
+            "Dry Fruits & Cereals": [
+                ["Almond", 800],
+                ["Cashew", 900],
+                ["Rice", 60],
+                ["Wheat", 45]
+            ],
+
+            "Kitchenware": [
+                ["Plate", 100],
+                ["Glass", 50],
+                ["Cooker", 1200]
+            ],
+
+            "Appliances": [
+                ["Mixer", 2500],
+                ["Toaster", 1500],
+                ["Electric Kettle", 1200]
+            ]
+        },
+
+        "Snacks & Drinks":{
+
+            "Chips & Namkeens": [
+                ["Bingo Mad Angles",37],
+                ["Lays",32],
+                ["Kurkure Puffcorn",20],
+                ["Uncle Chips",25]
+            ],
+
+            "Sweets & Chocolates":[
+                ["Dairy Milk",25],
+                ["Kit Kat",35],
+                ["Munch",20],
+                ["5 Star",20],
+                ["Gems",20]
+            ],
+
+            "Bakery & Biscuits":[
+                ["Hide & Seek",42],
+                ["Winkies Love Bite",20],
+                ["Dark Fantasy",39],
+                ["Mom's Magic",27]
+            ]
+
+        },
+
+        "Electronics": {
+            "Mobile Accessories": [
+                ["Charger", 500],
+                ["Earphones", 800],
+                ["Mobile Stand",250],
+                ["Type-C Data Cable",239]
+            ],
+
+            "Computer Accessories": [
+                ["Mouse", 500],
+                ["Keyboard", 1200],
+                ["Mouse Pad",59],
+                ["Pen Drive 256 gb",2228]
+            ],
+
+            "Daily Essentials":[
+                ["Agaro Foldable Hair Dryer",716],
+                ["Multi Grooming Trimmer",979],
+                ["Hair Straightener",999]
+            ]
+        },
+
+        "Stationery" :{
+
+            "Notebook & Diaries":[
+                ["A4 Long Notebook",65],
+                ["B5 Classmate Notebook",48],
+                ["Pocket Diary",35],
+                ["Spiral Notebook",95],
+                ["Management Diary",367]
+            ],
+
+            "Pens & Pencils":[
+                ["Gel Pen (10 Pcs)",122],
+                ["Dark Pencils (10 Pcs)",60],
+                ["pentonic Pen (Black 10 Pcs)",120],
+                ["Pentonic Pen (Blue 10 Pcs)",120]
+            ],
+
+            "Files & Office Needs":[
+
+                ["Stick Files (3 Pcs)",27],
+                ["Scissors",53],
+                ["Sticky Notes (500 Pcs)",90],
+                ["File Folder (Transparent 1 Pc)",30],
+                ["Large Paper Cutter",30],
+                ["Kangaro Stapler",106]
+            ]
+        }
+    }
