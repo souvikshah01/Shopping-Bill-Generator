@@ -35,3 +35,17 @@ python project.py
 ```
 
 6. Follow the on-screen menu to select products and generate an invoice.
+
+7. ## Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### 2. Product Selection
+![Product Selection](screenshots/product-selection.png)
+
+### 3. Shopping Cart
+![Shopping Cart](screenshots/shopping-cart.png)
+
+### 4. Final Invoice
+![Final Invoice](screenshots/final-invoice.png) 
