@@ -31,7 +31,7 @@ Shopping Bill Generator is a Python-based application that automates the shoppin
 5. Run:
 
 ```bash
-python shopping_bill_generator.py
+python project.py
 ```
 
 6. Follow the on-screen menu to select products and generate an invoice.
