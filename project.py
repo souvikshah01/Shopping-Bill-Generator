@@ -36,20 +36,7 @@ def display_menu(menu):
     for item in menu:
         print(f"{number}. {item}")
         number += 1
-
-def read_menu_choice(prompt, maximum):
-    choice = input(prompt).strip()
-    if not choice.isdigit():
-        print("Please enter a valid number.")
-        return None
-
-    choice = int(choice)
-    if choice < 1 or choice > maximum:
-        print("Invalid choice. Please try again.")
-        return None
-
-    return choice
-
+        
 def customer_details():
     name = input("\nEnter Customer Name: ").strip()
 
