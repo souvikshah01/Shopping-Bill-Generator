@@ -302,5 +302,5 @@ def main():
         # If the user went back, the main menu is displayed again as well.
 
 
-if __name__ == "__main__":
-    main()
+
+main()
